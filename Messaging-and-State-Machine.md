@@ -20,7 +20,7 @@ Client turns on:
 - client announces mac to master
 - master announces timer to client. 
 if client is already known and calibration has happened: 
-* assume that client has been calibrated and send geometric position to client
+- - assume that client has been calibrated and send geometric position to client
 
 
 
