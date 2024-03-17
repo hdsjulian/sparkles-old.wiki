@@ -23,5 +23,30 @@ if client is already known and calibration has happened:
 - - assume that client has been calibrated and send geometric position to client
 - client sends "timer received" to master and turns into "wait for calibration request
 
+Client is in "wait for calibration request"
+- audio peaks are recorded with exact time
+- master determines based on clients how many seconds it will take for all calibrations. assuming 1 sec per calibration. determines "offset when to start"
+- master sends "send me calibration data for ping 1...x" request to client 1...x
+- client sends calibration times for each request and waits for confirmation with final geoposition
+- master calculates geoposition, sends to client and says "go into sleep until time offset x" 
+
+All clients are calibrated
+- master sends calibration blink pattern
+- what to do if not all lights work?
+- can master be attached to laptop for output? should it?
+- should master log to SD-Card? (yes, probably)
+
+
+Every hour: 
+- clients turn on for 30 seconds
+- Master sends timer calbration
+
+
+Idea: 
+- attach esp32 to laptop and send "send me telemetry" request to master
+- esp32 attached to laptop can also ask for telemetry from client
+- can esp32 with screen be used for this?
+
+
 
 
