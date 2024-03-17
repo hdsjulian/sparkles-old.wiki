@@ -32,10 +32,16 @@ Client is in "wait for calibration request"
 
 All clients are calibrated
 - master sends calibration blink pattern
-- what to do if not all lights work?
-- can master be attached to laptop for output? should it?
+- what to do if not all lights work: set master to recalibrate.
+- attach master to laptop for output or use liligo t-display
 - should master log to SD-Card? (yes, probably)
 
+
+system is running: 
+- master needs clock. master then sends offset for deep sleep to all clients
+
+system wakes up from deep sleep: 
+- master broadcasts commands for animation patterns
 
 Every hour: 
 - clients turn on for 30 seconds
